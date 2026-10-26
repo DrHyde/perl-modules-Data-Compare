@@ -3,8 +3,10 @@ use ExtUtils::MakeMaker qw(WriteMakefile);
 WriteMakefile(
   NAME         => 'Data::Compare',
   MIN_PERL_VERSION => 5.006,
-  META_MERGE => {
+  META_ADD => {
     license => ["artistic_1", "gpl_2"],
+},
+META_MERGE => {
     resources => {
       repository => 'https://github.com/DrHyde/perl-modules-Data-Compare',
       bugtracker => 'https://github.com/DrHyde/perl-modules-Data-Compare/issues'
